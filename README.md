@@ -8,3 +8,11 @@ A public log of things I am learning
 - Read a new open-source project
 
 *Logged on 2026-12-26 (round 1).*
+
+## Notes to self
+
+- Prefer simple solutions
+- Commit small changes often
+- Document experiments
+
+*Logged on 2026-12-27 (round 2).*
