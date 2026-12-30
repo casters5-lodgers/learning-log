@@ -24,3 +24,11 @@ A public log of things I am learning
 - Python packaging
 
 *Logged on 2026-12-28 (round 3).*
+
+## Side project ideas
+
+- CLI habit tracker
+- Markdown note indexer
+- Small JSON formatter
+
+*Logged on 2026-12-30 (round 4).*
